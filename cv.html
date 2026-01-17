@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Aparup Chowdhury - CV</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+    body {
+        margin: 0;
+        font-family: "Segoe UI", Tahoma, sans-serif;
+        background: #f4f4f4;
+    }
+
+    .cv {
+        max-width: 1000px;
+        margin: 20px auto;
+        display: flex;
+        background: #fff;
+        box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+
+    /* LEFT COLUMN */
+    .left {
+        width: 32%;
+        background: #e9e9e9;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .left img {
+        width: 100%;
+        border-radius: 4px;
+        margin-bottom: 15px;
+    }
+
+    .section-title {
+        font-weight: bold;
+        margin-top: 20px;
+        margin-bottom: 8px;
+        color: #333;
+        text-transform: uppercase;
+        font-size: 14px;
+    }
+
+    .left p, .left li {
+        font-size: 13px;
+        color: #333;
+        margin: 5px 0;
+    }
+
+    ul {
+        padding-left: 18px;
+    }
+
+    /* RIGHT COLUMN */
+    .right {
+        width: 68%;
+        padding: 25px;
+        box-sizing: border-box;
+    }
+
+    .name {
+        font-size: 32px;
+        font-weight: bold;
+        color: #6a00ff;
+    }
+
+    .about {
+        background: #ffc066;
+        padding: 15px;
+        margin: 15px 0;
+        color: #3a1c00;
+        font-weight: 600;
+    }
+
+    .right h3 {
+        color: #6a00ff;
+        margin-top: 25px;
+        margin-bottom: 10px;
+    }
+
+    .right p, .right li {
+        font-size: 14px;
+        color: #222;
+        line-height: 1.6;
+    }
+
+    .project-title {
+        font-weight: bold;
+        margin-top: 10px;
+    }
+
+    a {
+        color: #000;
+        text-decoration: none;
+        font-size: 13px;
+    }
+
+    @media(max-width: 768px) {
+        .cv {
+            flex-direction: column;
+        }
+        .left, .right {
+            width: 100%;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="cv">
+
+    <!-- LEFT -->
+    <div class="left">
+
+        <img src="aparup.jpmg.jpeg" alt="Profile Image">
+
+        <p>
+            🔗 linkedin.com/in/aparup-chowdhury<br>
+            🔗 github.com/aparupchowdhury<br>
+            🔗 codeforces.com/profile/aparup_10
+        </p>
+
+        <div class="section-title">Education</div>
+        <p>
+            Bachelor of Science (B.Sc)<br>
+            Computer Science & Engineering<br>
+            Premier University, Chittagong
+        </p>
+
+        <div class="section-title">Contact</div>
+        <p>
+            📞 01601281394<br>
+            ✉️ aparupchowdhury458@gmail.com<br>
+            📍 Chowkbazar, Chattogram
+        </p>
+
+        <div class="section-title">Technical Skills</div>
+        <ul>
+            <li>JavaScript, React.js</li>
+            <li>Node.js, Express.js</li>
+            <li>MongoDB, Firebase</li>
+            <li>REST API, JWT Auth</li>
+            <li>Docker, CI/CD</li>
+            <li>Linux, AWS, Nginx</li>
+            <li>Git, GitHub, Postman</li>
+            <li>VS Code, Figma</li>
+        </ul>
+
+        <div class="section-title">Language</div>
+        <p>English</p>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right">
+
+        <div class="name">Aparup Chowdhury</div>
+
+        <div class="about">
+            I am a Computer Science student with a strong interest in Full Stack Web
+            Development and DevOps Engineering. I focus on building scalable
+            applications, secure backend systems, and deploying production-ready
+            solutions using modern DevOps practices.
+        </div>
+
+        <h3>Professional Experience</h3>
+        <p><b>Full Stack & DevOps Developer (Academic & Personal Projects)</b><br>
+        2023 – Present</p>
+        <ul>
+            <li>Developed full-stack applications using React, Node.js, Express, and REST APIs.</li>
+            <li>Implemented secure authentication (JWT, role-based access control).</li>
+            <li>Designed scalable backend architectures with database integration.</li>
+            <li>Containerized applications using Docker.</li>
+            <li>Automated deployment using CI/CD pipelines (GitHub Actions).</li>
+            <li>Deployed applications on Linux servers with Nginx.</li>
+        </ul>
+
+        <h3>Academic Projects</h3>
+
+        <p class="project-title">Scalable Full Stack Web App</p>
+        <ul>
+            <li>Built a production-ready web application with secure backend and database.</li>
+            <li>Implemented authentication, API security, and performance optimization.</li>
+            <li>Deployed using Docker and CI/CD pipeline.</li>
+        </ul>
+
+        <p class="project-title">DevOps Deployment Pipeline</p>
+        <ul>
+            <li>Automated build and deployment process using GitHub Actions.</li>
+            <li>Configured Docker containers and Nginx for production deployment.</li>
+        </ul>
+
+    </div>
+
+</div>
+
+</body>
+</html>
